@@ -1,42 +1,51 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.boton-rojo {
+  background-color: #d32f2f !important;
+  border-color: #d32f2f !important;
+  color: #fff !important;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.boton-rojo:hover {
+  background-color: #d32f2f !important;
+  border-color: #d32f2f !important;
+  color: #fff !important;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.toolbar-personalizada {
+  background-color: #ffffff !important;
+  border-bottom: 2px solid #e5e5e5;
+  padding: 0.8rem 2rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+
+.titulo-toolbar {
+  color: #d32f2f;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
 }
 
-.card {
-  padding: 2em;
+
+.p-selectbutton .p-button.p-highlight {
+  background-color: #d32f2f !important;
+  border-color: #d32f2f !important;
+  color: #fff !important;
 }
 
-.read-the-docs {
-  color: #888;
+
+.p-selectbutton .p-button:not(.p-highlight):hover {
+  border-color: #d32f2f !important;
+  color: #d32f2f !important;
+}
+
+.p-listbox .p-listbox-item.p-highlight {
+    background-color: #d32f2f !important;
+    border-color: #d32f2f !important;
+    color: #fff;
+}
+
+.p-listbox .p-listbox-item:not(.p-highlight):hover{
+    background-color: #fbe9e7 !important;
+    color: #d32f2f !important;
 }
